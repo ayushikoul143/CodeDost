@@ -1,4 +1,3 @@
-@"
 # CodeDost 🐍
 
 An interactive Hinglish Python learning app featuring beginner-friendly lessons, quizzes, a live code runner, and a Galti Museum for debugging common errors.
